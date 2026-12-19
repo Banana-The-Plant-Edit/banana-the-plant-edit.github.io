@@ -6,14 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>BANANA — The Plant Edit</title>
-<meta name="description" content="An exotic plant studio dedicated to Platycerium and the art of botanical living.">
+
+<meta name="description" content="BANANA — The Plant Edit. An exotic plant studio celebrating Platycerium, Staghorn Ferns and botanical artistry.">
+
+<meta name="theme-color" content="#f7f5ef">
 
 <style>
 :root {
   --cream: #f7f5ef;
   --green: #263e30;
-  --sage: #a6ad96;
+  --deep-green: #192d22;
   --gold: #a68c61;
+  --muted: #777c70;
 }
 
 * {
@@ -29,211 +33,157 @@ html {
 body {
   background: var(--cream);
   color: var(--green);
-  font-family: Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 /* HEADER */
 
 header {
-  padding: 28px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  padding: 38px 20px;
+  text-align: center;
   border-bottom: 1px solid #e5e1d7;
 }
 
 .logo {
-  font-size: 25px;
-  letter-spacing: 6px;
+  font-size: 34px;
+  letter-spacing: 9px;
+  font-weight: normal;
 }
 
 .logo span {
   display: block;
-  text-align: center;
   font-family: Arial, sans-serif;
-  font-size: 8px;
-  letter-spacing: 3px;
-  margin-top: 7px;
+  font-size: 9px;
+  letter-spacing: 5px;
+  margin-top: 12px;
 }
 
-nav {
-  display: flex;
-  gap: 30px;
-}
+/* COMMON SECTIONS */
 
-nav a {
-  color: var(--green);
-  text-decoration: none;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-/* HERO */
-
-.hero {
-  min-height: 680px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  padding: 65px 9%;
-  gap: 60px;
-}
-
-.hero-text {
+section {
+  padding: 105px 9%;
   text-align: center;
 }
 
-.eyebrow {
+.section-label {
   color: var(--gold);
   font-family: Arial, sans-serif;
   font-size: 10px;
   letter-spacing: 4px;
+  text-transform: uppercase;
   margin-bottom: 28px;
 }
 
-h1 {
-  font-size: clamp(55px, 8vw, 95px);
+h2 {
+  font-size: clamp(34px, 5vw, 49px);
   font-weight: normal;
-  letter-spacing: 8px;
+  line-height: 1.35;
 }
 
-.subtitle {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 5px;
-  margin-top: 15px;
-}
-
-.hero-text p {
-  max-width: 390px;
-  margin: 35px auto;
+.section-text {
+  max-width: 700px;
+  margin: 30px auto 0;
   font-size: 16px;
-  line-height: 2;
-  color: #777c70;
+  line-height: 2.1;
+  color: var(--muted);
 }
 
-.button {
-  display: inline-block;
-  padding: 15px 27px;
-  border: 1px solid var(--green);
-  color: var(--green);
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-decoration: none;
-  transition: .3s;
-}
-
-.button:hover {
-  background: var(--green);
-  color: white;
-}
-
-.hero-image {
-  height: 520px;
-  background: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1200")
-    center / cover;
+.section-text p + p {
+  margin-top: 18px;
 }
 
 /* ABOUT */
 
 .about {
+  padding-top: 125px;
+  padding-bottom: 125px;
+}
+
+.about h2 {
+  max-width: 750px;
+  margin: auto;
+}
+
+/* OBSESSION */
+
+.obsession {
   background: var(--green);
   color: var(--cream);
-  padding: 100px 10%;
-  text-align: center;
 }
 
-.section-label {
-  font-family: Arial, sans-serif;
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 4px;
-  margin-bottom: 25px;
+.obsession h2 {
+  font-size: clamp(32px, 5vw, 46px);
 }
 
-h2 {
-  font-size: clamp(32px, 5vw, 48px);
-  font-weight: normal;
+.obsession .section-text {
+  color: #d7ddd3;
 }
 
-.about p {
-  max-width: 650px;
-  margin: 30px auto 0;
-  line-height: 2;
-  font-size: 16px;
-  color: #d8ded5;
-}
-
-/* COLLECTION */
-
-.collection {
-  padding: 105px 8%;
-  text-align: center;
-}
-
-.collection-intro {
-  max-width: 600px;
-  margin: 25px auto 55px;
-  line-height: 2;
-  color: #777c70;
-}
-
-.plants {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+.obsession-list {
+  max-width: 570px;
+  margin: 35px auto 0;
+  list-style: none;
   text-align: left;
 }
 
-.plants img {
-  width: 100%;
-  height: 350px;
-  object-fit: cover;
+.obsession-list li {
+  padding: 17px 5px;
+  border-bottom: 1px solid rgba(255,255,255,.16);
+  font-size: 16px;
+  line-height: 1.7;
 }
 
-.plants h3 {
-  font-size: 21px;
-  font-weight: normal;
-  margin-top: 20px;
+.obsession-list li::before {
+  content: "✳";
+  color: var(--gold);
+  margin-right: 15px;
 }
 
-.plants p {
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: #898b7d;
-  margin-top: 10px;
+/* PHILOSOPHY */
+
+.philosophy {
+  background: #eae8dd;
 }
 
-/* SIGNATURE */
-
-.signature {
-  background: #ece9df;
-  padding: 90px 10%;
-  text-align: center;
+.philosophy h2 {
+  font-size: clamp(38px, 6vw, 54px);
 }
 
-.signature p {
-  max-width: 600px;
-  margin: 25px auto 0;
-  line-height: 2;
-  color: #777c70;
+.philosophy .section-text {
+  max-width: 620px;
+}
+
+/* AESTHETIC */
+
+.aesthetic {
+  background: var(--deep-green);
+  color: var(--cream);
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.aesthetic h2 {
+  font-size: clamp(38px, 6vw, 58px);
+}
+
+.aesthetic .section-text {
+  color: #d4dbd0;
 }
 
 /* CONTACT */
 
 .contact {
-  padding: 90px 10%;
-  text-align: center;
+  padding-top: 115px;
+  padding-bottom: 115px;
 }
 
-.contact p {
-  margin: 25px auto;
-  max-width: 450px;
-  line-height: 2;
-  color: #777c70;
+.contact h2 {
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact .section-text {
+  max-width: 540px;
 }
 
 /* FOOTER */
@@ -241,57 +191,53 @@ h2 {
 footer {
   background: var(--green);
   color: var(--cream);
-  text-align: center;
   padding: 45px 20px;
+  text-align: center;
 }
 
-footer .logo {
-  font-size: 24px;
+.footer-logo {
+  font-size: 25px;
+  letter-spacing: 7px;
 }
 
 footer p {
   font-family: Arial, sans-serif;
   font-size: 9px;
   letter-spacing: 3px;
-  margin-top: 14px;
+  margin-top: 15px;
   color: #c4cbbd;
 }
 
 /* MOBILE */
 
-@media(max-width: 750px) {
+@media (max-width: 600px) {
+
   header {
-    flex-direction: column;
-    gap: 22px;
+    padding: 32px 15px;
   }
 
-  nav {
-    gap: 16px;
+  .logo {
+    font-size: 29px;
+    letter-spacing: 7px;
   }
 
-  nav a {
-    font-size: 9px;
+  section {
+    padding: 80px 8%;
   }
 
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 65px 7%;
-    gap: 35px;
+  .about {
+    padding-top: 95px;
+    padding-bottom: 95px;
   }
 
-  .hero-image {
-    height: 380px;
+  .obsession-list li {
+    font-size: 14px;
   }
+}
 
-  .plants {
-    grid-template-columns: 1fr;
-    max-width: 480px;
-    margin: auto;
-    gap: 40px;
-  }
-
-  .plants img {
-    height: 380px;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 </style>
@@ -299,58 +245,14 @@ footer p {
 
 <body>
 
-<!-- HEADER -->
+<!-- BRAND HEADER -->
 
 <header>
-  <a href="#" style="text-decoration:none;color:inherit">
-    <div class="logo">
-      BANANA
-      <span>THE PLANT EDIT</span>
-    </div>
-  </a>
-
-  <nav>
-    <a href="#about">ABOUT</a>
-    <a href="#collection">COLLECTION</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+  <div class="logo">
+    BANANA
+    <span>THE PLANT EDIT</span>
+  </div>
 </header>
-
-
-<!-- HERO -->
-
-<section class="hero">
-
-  <div class="hero-text">
-
-    <div class="eyebrow">
-      AN EXOTIC PLANT STUDIO
-    </div>
-
-    <h1>BANANA</h1>
-
-    <div class="subtitle">
-      THE PLANT EDIT
-    </div>
-
-    <p>
-      An appreciation of the extraordinary.
-      Exploring the sculptural beauty of
-      Platycerium and the art of botanical living.
-    </p>
-
-    <a href="#collection" class="button">
-      DISCOVER OUR WORLD
-    </a>
-
-  </div>
-
-  <div class="hero-image"
-       role="img"
-       aria-label="Botanical greenery">
-  </div>
-
-</section>
 
 
 <!-- ABOUT -->
@@ -358,79 +260,83 @@ footer p {
 <section class="about" id="about">
 
   <div class="section-label">
-    OUR STORY
+    ABOUT
   </div>
 
   <h2>
-    Nature, collected with character.
+    Welcome to a different kind of green.
   </h2>
 
-  <p>
-    BANANA — The Plant Edit is an exotic plant
-    studio celebrating the extraordinary world
-    of Platycerium, popularly known as Staghorn Ferns.
+  <div class="section-text">
 
-    <br><br>
+    <p>
+      BANANA — The Plant Edit is an exotic plant studio
+      celebrating the extraordinary beauty of nature
+      through sculptural botanical forms.
+    </p>
 
-    We see plants as living sculptures.
-    Their forms, textures and individuality
-    inspire our appreciation of botanical artistry.
-  </p>
+    <p>
+      Our world revolves around the fascinating genus
+      Platycerium, popularly known as Staghorn Ferns —
+      plants that blur the line between botanical life
+      and living art.
+    </p>
+
+    <p>
+      We see plants as more than décor. They are
+      expressions of character, form, texture
+      and individuality.
+    </p>
+
+  </div>
 
 </section>
 
 
-<!-- COLLECTION -->
+<!-- OUR OBSESSION -->
 
-<section class="collection" id="collection">
+<section class="obsession" id="obsession">
 
   <div class="section-label">
-    THE BOTANICAL EDIT
+    OUR OBSESSION
   </div>
 
   <h2>
-    The art of the unusual.
+    Platycerium.<br>
+    Living sculpture.<br>
+    Botanical artistry.
   </h2>
 
-  <p class="collection-intro">
-    From sculptural fronds to intricate shield leaves,
-    discover the fascinating character of Platycerium.
-  </p>
+  <div class="section-text">
 
-  <div class="plants">
-
-    <div>
-      <img
-        src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=900"
-        alt="Botanical foliage">
-      <h3>Platycerium</h3>
-      <p>THE SCULPTURAL GENUS</p>
-    </div>
-
-    <div>
-      <img
-        src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=900"
-        alt="Exotic botanical greenery">
-      <h3>Staghorn Ferns</h3>
-      <p>NATURE'S LIVING ART</p>
-    </div>
-
-    <div>
-      <img
-        src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=900"
-        alt="Indoor botanical plants">
-      <h3>Botanical Artistry</h3>
-      <p>FORM & TEXTURE</p>
-    </div>
+    <p>
+      From dramatic antler-like fronds to intricate
+      shield leaves, every Staghorn Fern has its own
+      personality and presence.
+    </p>
 
   </div>
+
+  <ul class="obsession-list">
+
+    <li>Rare and exotic Platycerium varieties.</li>
+
+    <li>Sculptural Staghorn Ferns.</li>
+
+    <li>Artistic mounting and botanical displays.</li>
+
+    <li>Thoughtfully curated plant collections.</li>
+
+    <li>The art of growing and nurturing unusual plants.</li>
+
+  </ul>
 
 </section>
 
 
-<!-- PHILOSOPHY -->
+<!-- OUR PHILOSOPHY -->
 
-<section class="signature">
+<section class="philosophy" id="philosophy">
 
   <div class="section-label">
     OUR PHILOSOPHY
@@ -441,45 +347,73 @@ footer p {
     Appreciate more.
   </h2>
 
-  <p>
-    Every plant tells a story.
-    Every frond has a form.
-    Every detail deserves attention.
+  <div class="section-text">
 
-    <br><br>
+    <p>
+      We believe in collecting less, appreciating more.
+    </p>
 
-    A little wild. A little unusual.
-    Entirely botanical.
-  </p>
+    <p>
+      Every plant tells a story. Every frond has a form.
+      Every detail deserves attention.
+    </p>
+
+    <p>
+      Our approach is rooted in curiosity, craftsmanship
+      and a deep appreciation for the unusual.
+    </p>
+
+  </div>
 
 </section>
 
 
-<!-- CONTACT -->
+<!-- THE AESTHETIC -->
+
+<section class="aesthetic" id="aesthetic">
+
+  <div class="section-label">
+    THE AESTHETIC
+  </div>
+
+  <h2>
+    A little wild.<br>
+    A little unusual.<br>
+    Entirely botanical.
+  </h2>
+
+  <div class="section-text">
+
+    <p>
+      Think lush tropical worlds, sculptural silhouettes,
+      earthy textures and understated luxury.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT US -->
 
 <section class="contact" id="contact">
 
   <div class="section-label">
-    GET IN TOUCH
+    CONTACT US
   </div>
 
   <h2>
-    Let's grow something extraordinary.
+    For those who see nature differently.
   </h2>
 
-  <p>
-    For botanical enquiries, collaborations
-    and conversations about the extraordinary
-    world of Platycerium.
-  </p>
+  <div class="section-text">
 
-  <a
-    href="https://www.instagram.com/"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="button">
-    CONNECT WITH US
-  </a>
+    <p>
+      For enquiries, collaborations and conversations
+      about the extraordinary world of Platycerium.
+    </p>
+
+  </div>
 
 </section>
 
@@ -488,13 +422,18 @@ footer p {
 
 <footer>
 
-  <div class="logo">
+  <div class="footer-logo">
     BANANA
   </div>
 
   <p>THE PLANT EDIT</p>
 
   <p>AN EXOTIC PLANT STUDIO</p>
+
+  <p>
+    STAY CURIOUS. STAY BOTANICAL.
+    STAY A LITTLE WILD. 🌿
+  </p>
 
   <p>
     © 2026 BANANA — THE PLANT EDIT
