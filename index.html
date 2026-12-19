@@ -1,8 +1,13 @@
 
+
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>BANANA — The Plant Edit</title>
@@ -12,200 +17,371 @@
 <meta name="theme-color" content="#f7f5ef">
 
 <style>
+
 :root {
+
   --cream: #f7f5ef;
+
   --green: #263e30;
+
   --deep-green: #192d22;
+
   --gold: #a68c61;
+
   --muted: #777c70;
+
 }
 
 * {
+
   margin: 0;
+
   padding: 0;
+
   box-sizing: border-box;
+
 }
 
 html {
+
   scroll-behavior: smooth;
+
 }
 
 body {
+
   background: var(--cream);
+
   color: var(--green);
+
   font-family: Georgia, "Times New Roman", serif;
+
 }
 
 /* HEADER */
 
 header {
+
   padding: 38px 20px;
+
   text-align: center;
+
   border-bottom: 1px solid #e5e1d7;
+
 }
 
 .logo {
+
   font-size: 34px;
+
   letter-spacing: 9px;
+
   font-weight: normal;
+
 }
 
 .logo span {
+
   display: block;
+
   font-family: Arial, sans-serif;
+
   font-size: 9px;
+
   letter-spacing: 5px;
+
   margin-top: 12px;
+
 }
 
 /* COMMON SECTIONS */
 
 section {
+
   padding: 105px 9%;
+
   text-align: center;
+
 }
 
 .section-label {
+
   color: var(--gold);
+
   font-family: Arial, sans-serif;
+
   font-size: 10px;
+
   letter-spacing: 4px;
+
   text-transform: uppercase;
+
   margin-bottom: 28px;
+
 }
 
 h2 {
+
   font-size: clamp(34px, 5vw, 49px);
+
   font-weight: normal;
+
   line-height: 1.35;
+
 }
 
 .section-text {
+
   max-width: 700px;
+
   margin: 30px auto 0;
+
   font-size: 16px;
+
   line-height: 2.1;
+
   color: var(--muted);
+
 }
 
 .section-text p + p {
+
   margin-top: 18px;
+
 }
 
 /* ABOUT */
 
 .about {
+
   padding-top: 125px;
+
   padding-bottom: 125px;
+
 }
 
 .about h2 {
+
   max-width: 750px;
+
   margin: auto;
+
 }
 
-/* OBSESSION */
+/* OUR OBSESSION */
 
 .obsession {
+
   background: var(--green);
+
   color: var(--cream);
+
 }
 
 .obsession h2 {
+
   font-size: clamp(32px, 5vw, 46px);
+
 }
 
 .obsession .section-text {
+
   color: #d7ddd3;
+
 }
 
 .obsession-list {
+
   max-width: 570px;
+
   margin: 35px auto 0;
+
   list-style: none;
+
   text-align: left;
+
 }
 
 .obsession-list li {
+
   padding: 17px 5px;
+
   border-bottom: 1px solid rgba(255,255,255,.16);
+
   font-size: 16px;
+
   line-height: 1.7;
+
 }
 
 .obsession-list li::before {
+
   content: "✳";
+
   color: var(--gold);
+
   margin-right: 15px;
+
 }
 
 /* PHILOSOPHY */
 
 .philosophy {
+
   background: #eae8dd;
+
 }
 
 .philosophy h2 {
+
   font-size: clamp(38px, 6vw, 54px);
+
 }
 
 .philosophy .section-text {
+
   max-width: 620px;
+
 }
 
-/* AESTHETIC */
+/* THE AESTHETIC */
 
 .aesthetic {
+
   background: var(--deep-green);
+
   color: var(--cream);
+
   padding-top: 120px;
+
   padding-bottom: 120px;
+
 }
 
 .aesthetic h2 {
+
   font-size: clamp(38px, 6vw, 58px);
+
 }
 
 .aesthetic .section-text {
+
   color: #d4dbd0;
+
 }
 
-/* CONTACT */
+/* CONTACT US */
 
 .contact {
+
   padding-top: 115px;
+
   padding-bottom: 115px;
+
 }
 
 .contact h2 {
+
   max-width: 700px;
+
   margin: auto;
+
 }
 
 .contact .section-text {
+
   max-width: 540px;
+
+}
+
+/* INSTAGRAM */
+
+.instagram-link {
+
+  margin-top: 38px;
+
+  text-align: center;
+
+}
+
+.instagram-link a {
+
+  display: inline-block;
+
+  color: var(--green);
+
+  font-family: Arial, sans-serif;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  line-height: 2.5;
+
+  text-decoration: none;
+
+  transition: color .3s;
+
+}
+
+.instagram-link a:hover {
+
+  color: var(--gold);
+
+}
+
+.instagram-link .instagram-icon {
+
+  font-size: 19px;
+
+  vertical-align: middle;
+
+  margin-right: 8px;
+
+}
+
+.instagram-link .handle {
+
+  letter-spacing: 1px;
+
+  font-size: 12px;
+
 }
 
 /* FOOTER */
 
 footer {
+
   background: var(--green);
+
   color: var(--cream);
+
   padding: 45px 20px;
+
   text-align: center;
+
 }
 
 .footer-logo {
+
   font-size: 25px;
+
   letter-spacing: 7px;
+
 }
 
 footer p {
+
   font-family: Arial, sans-serif;
+
   font-size: 9px;
+
   letter-spacing: 3px;
+
   margin-top: 15px;
+
   color: #c4cbbd;
+
 }
 
 /* MOBILE */
@@ -213,34 +389,55 @@ footer p {
 @media (max-width: 600px) {
 
   header {
+
     padding: 32px 15px;
+
   }
 
   .logo {
+
     font-size: 29px;
+
     letter-spacing: 7px;
+
   }
 
   section {
+
     padding: 80px 8%;
+
   }
 
   .about {
+
     padding-top: 95px;
+
     padding-bottom: 95px;
+
   }
 
   .obsession-list li {
+
     font-size: 14px;
+
   }
+
 }
 
+/* ACCESSIBILITY */
+
 @media (prefers-reduced-motion: reduce) {
+
   html {
+
     scroll-behavior: auto;
+
   }
+
 }
+
 </style>
+
 </head>
 
 <body>
@@ -248,71 +445,101 @@ footer p {
 <!-- BRAND HEADER -->
 
 <header>
-  <div class="logo">
-    BANANA
-    <span>THE PLANT EDIT</span>
-  </div>
-</header>
 
+  <div class="logo">
+
+    BANANA
+
+    <span>THE PLANT EDIT</span>
+
+  </div>
+
+</header>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
 
   <div class="section-label">
+
     ABOUT
+
   </div>
 
   <h2>
+
     Welcome to a different kind of green.
+
   </h2>
 
   <div class="section-text">
 
     <p>
+
       BANANA — The Plant Edit is an exotic plant studio
+
       celebrating the extraordinary beauty of nature
+
       through sculptural botanical forms.
+
     </p>
 
     <p>
+
       Our world revolves around the fascinating genus
+
       Platycerium, popularly known as Staghorn Ferns —
+
       plants that blur the line between botanical life
+
       and living art.
+
     </p>
 
     <p>
+
       We see plants as more than décor. They are
+
       expressions of character, form, texture
+
       and individuality.
+
     </p>
 
   </div>
 
 </section>
 
-
 <!-- OUR OBSESSION -->
 
 <section class="obsession" id="obsession">
 
   <div class="section-label">
+
     OUR OBSESSION
+
   </div>
 
   <h2>
+
     Platycerium.<br>
+
     Living sculpture.<br>
+
     Botanical artistry.
+
   </h2>
 
   <div class="section-text">
 
     <p>
+
       From dramatic antler-like fronds to intricate
+
       shield leaves, every Staghorn Fern has its own
+
       personality and presence.
+
     </p>
 
   </div>
@@ -333,97 +560,146 @@ footer p {
 
 </section>
 
-
 <!-- OUR PHILOSOPHY -->
 
 <section class="philosophy" id="philosophy">
 
   <div class="section-label">
+
     OUR PHILOSOPHY
+
   </div>
 
   <h2>
+
     Collect less.<br>
+
     Appreciate more.
+
   </h2>
 
   <div class="section-text">
 
     <p>
+
       We believe in collecting less, appreciating more.
+
     </p>
 
     <p>
+
       Every plant tells a story. Every frond has a form.
+
       Every detail deserves attention.
+
     </p>
 
     <p>
+
       Our approach is rooted in curiosity, craftsmanship
+
       and a deep appreciation for the unusual.
+
     </p>
 
   </div>
 
 </section>
-
 
 <!-- THE AESTHETIC -->
 
 <section class="aesthetic" id="aesthetic">
 
   <div class="section-label">
+
     THE AESTHETIC
+
   </div>
 
   <h2>
+
     A little wild.<br>
+
     A little unusual.<br>
+
     Entirely botanical.
+
   </h2>
 
   <div class="section-text">
 
     <p>
+
       Think lush tropical worlds, sculptural silhouettes,
+
       earthy textures and understated luxury.
+
     </p>
 
   </div>
 
 </section>
-
 
 <!-- CONTACT US -->
 
 <section class="contact" id="contact">
 
   <div class="section-label">
+
     CONTACT US
+
   </div>
 
   <h2>
+
     For those who see nature differently.
+
   </h2>
 
   <div class="section-text">
 
     <p>
+
       For enquiries, collaborations and conversations
+
       about the extraordinary world of Platycerium.
+
     </p>
 
   </div>
 
-</section>
+  <div class="instagram-link">
 
+    <a
+
+      href="https://www.instagram.com/bananatheplantedit/"
+
+      target="_blank"
+
+      rel="noopener noreferrer">
+
+      <span class="instagram-icon">◎</span>
+
+      FOLLOW OUR BOTANICAL JOURNEY
+
+      <br>
+
+      <span class="handle">@bananatheplantedit</span>
+
+    </a>
+
+  </div>
+
+</section>
 
 <!-- FOOTER -->
 
 <footer>
 
   <div class="footer-logo">
+
     BANANA
+
   </div>
 
   <p>THE PLANT EDIT</p>
@@ -431,15 +707,21 @@ footer p {
   <p>AN EXOTIC PLANT STUDIO</p>
 
   <p>
+
     STAY CURIOUS. STAY BOTANICAL.
+
     STAY A LITTLE WILD. 🌿
+
   </p>
 
   <p>
+
     © 2026 BANANA — THE PLANT EDIT
+
   </p>
 
 </footer>
 
 </body>
+
 </html>
